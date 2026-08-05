@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Huzaifa — MERN Stack Developer</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="grid-overlay"></div>
+
+<nav class="navbar">
+  <div class="nav-mark">H<span class="dot">.</span></div>
+  <ul class="nav-links">
+    <li><a href="#about">about</a></li>
+    <li><a href="#stack">stack</a></li>
+    <li><a href="#projects">projects</a></li>
+    <li><a href="#contact">contact</a></li>
+  </ul>
+</nav>
+
+<header class="hero" id="about">
+  <p class="eyebrow">// full-stack javascript developer</p>
+  <h1>Huzaifa builds<br>the whole request<br><span class="accent">— client to database.</span></h1>
+  <p class="hero-sub">MERN stack developer focused on real-time apps and clean data flow. Currently shipping projects on GitHub.</p>
+  <div class="hero-actions">
+    <a href="#projects" class="btn btn-primary">View projects</a>
+    <a href="https://github.com/mhuzaifa0" target="_blank" class="btn btn-ghost">GitHub ↗</a>
+  </div>
+</header>
+
+<section class="stack" id="stack">
+  <p class="section-label">01 / the stack, in order of request flow</p>
+  <div class="layers">
+    <div class="layer" style="--i:0">
+      <span class="layer-tag">04</span>
+      <h3>MongoDB</h3>
+      <p>Document storage, schema design with Mongoose.</p>
+    </div>
+    <div class="layer" style="--i:1">
+      <span class="layer-tag">03</span>
+      <h3>Express</h3>
+      <p>REST APIs, middleware, auth, routing.</p>
+    </div>
+    <div class="layer" style="--i:2">
+      <span class="layer-tag">02</span>
+      <h3>React</h3>
+      <p>Component-driven UIs, state management, hooks.</p>
+    </div>
+    <div class="layer" style="--i:3">
+      <span class="layer-tag">01</span>
+      <h3>Node.js</h3>
+      <p>Runtime, real-time sockets, server logic.</p>
+    </div>
+  </div>
+</section>
+
+<section class="projects" id="projects">
+  <p class="section-label">02 / selected work</p>
+  <div class="project-list">
+    <article class="project-row">
+      <div class="project-info">
+        <h3>CollabBoard</h3>
+        <p>Real-time Trello-style board — drag-and-drop cards synced instantly across users.</p>
+        <div class="tags"><span>React</span><span>Node</span><span>Socket.io</span><span>MongoDB</span></div>
+      </div>
+      <a href="#" class="project-link">source ↗</a>
+    </article>
+    <article class="project-row">
+      <div class="project-info">
+        <h3>Multiplayer Quiz Arena</h3>
+        <p>Live multiplayer quiz rooms with a host screen and synced leaderboard.</p>
+        <div class="tags"><span>Socket.io</span><span>Express</span><span>JS</span></div>
+      </div>
+      <a href="#" class="project-link">source ↗</a>
+    </article>
+    <article class="project-row">
+      <div class="project-info">
+        <h3>This portfolio</h3>
+        <p>Hand-built, no framework — just to prove the fundamentals still hold up.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+      </div>
+      <a href="#" class="project-link">source ↗</a>
+    </article>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <p class="section-label">03 / get in touch</p>
+  <h2>Have a project in mind?<br>Let's wire it up.</h2>
+  <form class="contact-form" onsubmit="handleSubmit(event)">
+    <div class="form-row">
+      <input type="text" placeholder="name" required>
+      <input type="email" placeholder="email" required>
+    </div>
+    <textarea placeholder="what are we building?" rows="4" required></textarea>
+    <button type="submit" class="btn btn-primary">Send message</button>
+    <p class="form-status" id="formStatus"></p>
+  </form>
+</section>
+
+<footer>
+  <p>Built by Huzaifa — <span id="year"></span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
